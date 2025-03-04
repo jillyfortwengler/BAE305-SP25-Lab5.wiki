@@ -21,10 +21,25 @@ From the SparkFun Inventor’s kit:
 ## Part 1 - Blinking an LED
 1. We assembled our redboard and breadboard onto the sparkfun base.
 INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already done
-2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A circuit diagram and the real layout of our board is shown below in Figures 1 and 2. 
+2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures 1 and 2. 
 PICS
 3. We opened the blink program from Arduino IDE and downloaded it to the Arduino. The code for this program is shown below.
-CODEEEEE
+```cpp
+// the setup function runs once when you press reset or power the board
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+}
+
+// the loop function runs over and over again forever
+void loop() {
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(1000);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(1000);                      // wait for a second
+}
+```
+
 4. 
 ## Part 2 - Controlled an LED with a potentiometer
 1. We opened the program Analog Read Serial and downloaded it to the Arduino. The code for this program is shown below.
