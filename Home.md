@@ -35,28 +35,28 @@ PICS
 4. We added the code from part one to the new code from this part to set the blinking time to the value read from the potentiometer.
 - we had to set a variable equal to the potentiometer value (sensor value), then set the delay to equal that variable. It needs to read the sensor before turning on and off. The delay for LED should be the sensor value
 
-``` Arduino IDE
+``` cpp
 void setup() {
-> // initialize digital pin LED_BUILTIN as an output.
-> pinMode(LED_BUILTIN, OUTPUT);
-> // the setup function runs once you press reset or power the board
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+  // the setup function runs once you press reset or power the board
 // the setup routine runs once when you press reset:
 
-> // initialize serial communication at 9600 bits per second:
-> Serial.begin(9600);
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
 }
 
 //the loop function runs over and over again forever
 void loop() {
-> digitalWrite(LED_BUILTIN, HIGH);> // turn the LED on (HIGH is the voltage level)
-> delay(analogRead(A0));> > // wait for a second
-> digitalWrite(LED_BUILTIN, LOW);> // turn the LED off by making the voltage LOW
-> delay(analogRead(A0));> > wait for second
-> // read the input on analog pin 0;
-> int sensorValue = analogRead(A0);
-> // print out the value you read;
-> Serial.println(sensorValue);
-> delay(1);> > delay in between reads for stability
+   digitalWrite(LED_BUILTIN, HIGH);   // turn the LED on (HIGH is the voltage level)
+   delay(analogRead(A0));>               // wait for a second
+   digitalWrite(LED_BUILTIN, LOW);    // turn the LED off by making the voltage LOW
+   delay(analogRead(A0));                // wait for a second
+   // read the input on analog pin 0;
+   int sensorValue = analogRead(A0);
+   // print out the value you read;
+   Serial.println(sensorValue);
+   delay(1);                             // delay in between reads for stability
 }
 ```
 
