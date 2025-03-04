@@ -47,9 +47,31 @@ void loop() {
 ```
 
 4. 
+
 ## Part 2 - Controlled an LED with a potentiometer
 1. We opened the program Analog Read Serial and downloaded it to the Arduino. The code for this program is shown below.
-CODE
+```cpp
+// digital pin 2 has a pushbutton attached to it. Give it a name:
+int pushButton = 2;
+
+// the setup routine runs once when you press reset:
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+  // make the pushbutton's pin an input:
+  pinMode(pushButton, INPUT);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input pin:
+  int buttonState = digitalRead(pushButton);
+  // print out the state of the button:
+  Serial.println(buttonState);
+  delay(1);  // delay in between reads for stability
+}
+```
+
 2. Keeping our circuit from Part 1, we also connected our potentiometer to power with the variable resistance pin connected to A0. A schematic and a picture of our circuit are both shown below. 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202.png">
@@ -93,6 +115,7 @@ void loop() {
 <p align="center">
   <em>Figure X: Schematic for Circuit 1</em>
 </p>
+
 ## Part 4 - LED Dimmer using PWM
 
 
