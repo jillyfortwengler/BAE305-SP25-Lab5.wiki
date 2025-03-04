@@ -23,7 +23,7 @@ From the SparkFun Inventor’s kit:
 INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already done
 2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures X and X. 
 <p align="center">
-<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab-5/blob/main/Circuit%201.png">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201.png">
 </p>
 <p align="center">
   <em>Figure X: Schematic for Circuit 1</em>
@@ -52,7 +52,7 @@ void loop() {
 CODE
 2. Keeping our circuit from Part 1, we also connected our potentiometer to power with the variable resistance pin connected to A0. A schematic and a picture of our circuit are both shown below. 
 <p align="center">
-<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab-5/blob/main/Circuit%202.png">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202.png">
 </p>
 <p align="center">
   <em>Figure X: Schematic for Circuit 1</em>
@@ -88,7 +88,7 @@ void loop() {
 
 ## Part 3 - Controlling an LED with a photoresistor
 <p align="center">
-<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab-5/blob/main/Circuit%203.png">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203.png">
 </p>
 <p align="center">
   <em>Figure X: Schematic for Circuit 1</em>
