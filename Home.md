@@ -16,7 +16,7 @@ March 5 2025
 - A momentary button
 - Resistors: 10 kΩ
 
-#Assembly Procedures
+# Assembly Procedures
 ## Part 1 - Blinking an LED
 1. We assembled our redboard and breadboard onto the sparkfun base.
 INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already done
@@ -38,11 +38,11 @@ PICS
 ## Part 4 - LED Dimmer using PWM
 
 
-#Test Equipment
+# Test Equipment
 * An oscilloscope
 * A computer running Arduino IDE
 
-#Test Procedures
+# Test Procedures
 ## Part 1 - Blinking an LED
 
 ## Part 2 - Controlled an LED with a potentiometer
