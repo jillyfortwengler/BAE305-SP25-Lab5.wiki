@@ -21,8 +21,14 @@ From the SparkFun Inventor’s kit:
 ## Part 1 - Blinking an LED
 1. We assembled our redboard and breadboard onto the sparkfun base.
 INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already done
-2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures 1 and 2. 
-PICS
+2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures X and X. 
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab-5/blob/main/Circuit%201.png">
+</p>
+<p align="center">
+  <em>Figure X: Schematic for Circuit 1</em>
+</p>
+
 3. We opened the blink program from Arduino IDE and downloaded it to the Arduino. The code for this program is shown below.
 ```cpp
 // the setup function runs once when you press reset or power the board
@@ -44,8 +50,13 @@ void loop() {
 ## Part 2 - Controlled an LED with a potentiometer
 1. We opened the program Analog Read Serial and downloaded it to the Arduino. The code for this program is shown below.
 CODE
-2. Keeping our circuit from Part 1, we also connected our potentiometer to power with the variable resistance pin connected to A0. A circuit diagram and a picture of our circuit are both shown below. 
-PICS
+2. Keeping our circuit from Part 1, we also connected our potentiometer to power with the variable resistance pin connected to A0. A schematic and a picture of our circuit are both shown below. 
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab-5/blob/main/Circuit%202.png">
+</p>
+<p align="center">
+  <em>Figure X: Schematic for Circuit 1</em>
+</p>
 3. We opened the Serial Monitor to verify the Baud Rate on the serial monitor is 9600bps. 
 4. We added the code from part one to the new code from this part to set the blinking time to the value read from the potentiometer.
 - we had to set a variable equal to the potentiometer value (sensor value), then set the delay to equal that variable. It needs to read the sensor before turning on and off. The delay for LED should be the sensor value
@@ -76,7 +87,12 @@ void loop() {
 ```
 
 ## Part 3 - Controlling an LED with a photoresistor
-
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab-5/blob/main/Circuit%203.png">
+</p>
+<p align="center">
+  <em>Figure X: Schematic for Circuit 1</em>
+</p>
 ## Part 4 - LED Dimmer using PWM
 
 
