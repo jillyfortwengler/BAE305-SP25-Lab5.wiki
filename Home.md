@@ -30,7 +30,7 @@ INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already
   <em>Figure X: Schematic for Circuit 1</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20picture.JPG">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20picture.jpg">
 </p>
 <p align="center">
   <em>Figure X: Picture of Circuit 1</em>
@@ -191,7 +191,50 @@ void setup() {
 
 
 ## Part 4 - LED Dimmer using PWM
-1. We rebuilt the circuit from part 2 with the potentiometer, but changed the LED pin to one that is PWM capable (
+1. We rebuilt the circuit from part 2 with the potentiometer, but changed the LED pin to one that is PWM capable (we changed ours to pin 11). This updated circuit is shown in the following picture and schematic.
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204.png">
+</p>
+<p align="center">
+  <em>Figure X: Schematic for Circuit 4</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204%20picture.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit 4</em>
+</p>
+2. We added to our existing code so we could read the voltage from the potentiometer and map the voltage value, from 0 to 1023, to a value from 0 to 255.
+- to do this we used the base function map(value, fromLow, fromHigh, toLow, toHigh) and analogWrite(pin, mappedvalue). The way we actually altered our code to meet the goal mentioned above is shown below.
+```cpp
+/*
+  AnalogReadSerial
+  Reads an analog input on pin 0, prints the result to the Serial Monitor.
+  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+  This example code is in the public domain.
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
+*/
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+// the setup routine runs once when you press reset:
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+  void loop() {
+   // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(sensorValue); // delay in between reads for stability
+ int mappedvalue =  map(sensorValue, 0, 1023, 0, 255);
+  analogWrite(11, mappedvalue);
+  }
+// the loop routine runs over and over again forever:
+```
+3. We connected our oscilloscope to the LED pin and observed what happened to the LED as we turned the knob of the potentiometer.
 
 # Test Equipment
 * An oscilloscope
@@ -211,7 +254,12 @@ After controlling an LED by manually adjusting code, we then controlled the LED 
 For the third part of our lab, we replaced our potentiometer with a photoresistor. A photoresistor adjusts its resistance with light levels. To observe how it affected our circuit, we used different objects to block the light on the photoresistor, then noted the analog value output on the Serial Monitor. Using flashlights on our phone, the maximum value we observed was _____. Using our hands and clothing to completely shield the photoresistor, the minimum value we observed was _____. As we increased light, the resistance _____ and the  LED ____. As we decreased light, the resistance ____, and the LED ______. **Adjusted our code so the LED only turned on when the light level was low, like a nightlight or streetlight** 
 
 ## Part 4 - LED Dimmer using PWM
-
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204%20OS%20connect.jpg">
+</p>
+<p align="center">
+  <em>Figure X: Circuit 4 connected to the oscilloscope</em>
+</p>
 
 # Results
 
