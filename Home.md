@@ -271,7 +271,7 @@ For part four of this lab, we rebuilt the circuit from part 2 which used the pot
 
 ## Part 1 - Blinking an LED
 
-After our testing to determine the maximum delay required to make the LED appear as though it's always on, we determined that the maximum delay should be 10 UNIT??. An image of the LED appearing constantly on is shown below. 
+After our testing to determine the maximum delay required to make the LED appear as though it's always on, we determined that the maximum delay should be 10. An image of the LED appearing constantly on is shown below. 
 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20light%20on.jpg">
@@ -305,13 +305,13 @@ After we adjusted our code to turn on the LED when the brightness senses by the 
 ## Part 4 - LED Dimmer using PWM
 For part 4, we recorded what happens to the signal when we turned the knob of the potentiometer. When the potentiometer was reading 0, the LED was off, and no wave was displayed on the oscilloscope. As we increased the value of the potentiometer, it increased the wavelength on the oscilloscope and the brightness of the LED. The two images shown below are of the oscilloscope when the potentiometer was reading 49 and 950.
 <p align="center">
-<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%2049.jpg">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%2049.JPG">
 </p>
 <p align="center">
   <em>Figure 13: Oscilloscope when the potentiometer measured 49</em>
 </p>
 <p align="center">
-<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%20950.jpg">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%20950.JPG">
 </p>
 <p align="center">
   <em>Figure 14: Oscilloscope when the potentiometer measured 950</em>
