@@ -40,6 +40,21 @@ From the SparkFun Inventor’s kit:
 - We selected the board Arduino UNO (Tools>Board>Arduino Uno) and the COM port (Tools>Port>COM)
 
 ```cpp
+/*
+  Blink
+
+  Turns an LED on for one second, then off for one second, repeatedly.
+
+  Most Arduinos have an on-board LED you can control. On the UNO, MEGA and ZERO
+  it is attached to digital pin 13, on MKR1000 on pin 6. LED_BUILTIN is set to
+  the correct LED pin independent of which board is used.
+  If you want to know what pin the on-board LED is connected to on your Arduino
+  model, check the Technical Specs of your board at:
+  https://www.arduino.cc/en/Main/Products
+
+  This example code is in the public domain.
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/Blink
+*/
 // the setup function runs once when you press reset or power the board
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
@@ -60,6 +75,15 @@ void loop() {
 ## Part 2 - Controlled an LED with a potentiometer
 1. We opened the program Analog Read Serial and downloaded it to the Arduino. The code for this program is shown below.
 ```cpp
+/*
+  DigitalReadSerial
+
+  Reads a digital input on pin 2, prints the result to the Serial Monitor
+
+  This example code is in the public domain.
+
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/DigitalReadSerial
+*/
 // digital pin 2 has a pushbutton attached to it. Give it a name:
 int pushButton = 2;
 
@@ -100,6 +124,9 @@ void loop() {
 - we had to set a variable equal to the potentiometer value (sensor value), then set the delay to equal that variable. It needs to read the sensor before turning on and off. The delay for the LED should be the sensor value because the delay for the LED needs to be controllable. 
 
 ``` cpp
+/*
+  This code reads the potentiometer value to determine the delay in the blinking time of an LED.
+*/
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
   pinMode(LED_BUILTIN, OUTPUT);
@@ -144,18 +171,10 @@ void loop() {
 
 ```cpp
 /*
-  AnalogReadSerial
-
-
   Reads an analog input on pin 0, prints the result to the Serial Monitor.
-  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
   Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+  Blinks an LED when the result from the value of the photoresistor displayed on the Serial Monitor is less than 50. 
 
-
-  This example code is in the public domain.
-
-
-  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
 */
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
@@ -177,7 +196,7 @@ void setup() {
   delay(sensorValue); // delay in between reads for stability
 
 
- if (sensorValue < 50) {
+ if (sensorValue < 50) {                   // if the sensor reads less than 50 then..
   digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
   delay(sensorValue);                      // wait for a second
   digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
@@ -214,8 +233,7 @@ void setup() {
   Reads an analog input on pin 0, prints the result to the Serial Monitor.
   Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
   Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
-  This example code is in the public domain.
-  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
+  Reads the voltage from the potentiometer and maps the voltage value 
 */
 void setup() {
   // initialize digital pin LED_BUILTIN as an output.
