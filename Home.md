@@ -153,6 +153,7 @@ void loop() {
 
 ## Part 3 - Controlling an LED with a photoresistor
 1. We used our program from part 2 and replaced the potentiometer with a photoresistor in series with a 10kΩ resistor. The 5V pin was connected to the photoresistor, ground to the resistor, and we connected the node between the photoresistor and the 10kΩ resistor to A0.
+- In a photoresistor, resistance changes with light intensity. 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203.png">
 </p>
