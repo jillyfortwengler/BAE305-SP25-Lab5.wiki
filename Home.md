@@ -200,9 +200,15 @@ void setup() {
 # Test Procedures
 ## Part 1 - Blinking an LED
 
+To verify that our program was working correctly, we observed the behavior of our LED. The LED would flash with a small delay between each flash. We would then reduce the delay to demonstrate how we use digital signals to mimic analog signals. The human eye perceives constant light, but the LED is still flashing with a very small delay a between each flash. This is called “persistence of vision” and we use it in many real world applications such as ____. To determine the appropriate delay value to make our LED look like it is constantly on and not flashing, we first set the delay to a high value like 500. After determining that 500 had a long gap, we tried 250. When that had a shorter, but still long gap, we tried 100. We continued to reduce the delay time until we reached 10/11. This delay time caused the LED to appear to be constantly on without flashing.
+
 ## Part 2 - Controlled an LED with a potentiometer
 
+After controlling an LED by manually adjusting code, we then controlled the LED using a potentiometer. A potentiometer is a VARIABLE RESISTOR??? We adjusted our code to set the blinking time based on the value of the potentiometer. We observed that ______. 
+
 ## Part 3 - Controlling an LED with a photoresistor
+
+For the third part of our lab, we replaced our potentiometer with a photoresistor. A photoresistor adjusts its resistance with light levels. To observe how it affected our circuit, we used different objects to block the light on the photoresistor, then noted the analog value output on the Serial Monitor. Using flashlights on our phone, the maximum value we observed was _____. Using our hands and clothing to completely shield the photoresistor, the minimum value we observed was _____. As we increased light, the resistance _____ and the  LED ____. As we decreased light, the resistance ____, and the LED ______. **Adjusted our code so the LED only turned on when the light level was low, like a nightlight or streetlight** 
 
 ## Part 4 - LED Dimmer using PWM
 
