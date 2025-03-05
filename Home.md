@@ -206,6 +206,7 @@ void setup() {
 </p>
 2. We added to our existing code so we could read the voltage from the potentiometer and map the voltage value, from 0 to 1023, to a value from 0 to 255.
 - to do this we used the base function map(value, fromLow, fromHigh, toLow, toHigh) and analogWrite(pin, mappedvalue). The way we actually altered our code to meet the goal mentioned above is shown below.
+
 ```cpp
 /*
   AnalogReadSerial
@@ -234,6 +235,7 @@ void setup() {
   }
 // the loop routine runs over and over again forever:
 ```
+
 3. We connected our oscilloscope to the LED pin and observed what happened to the LED as we turned the knob of the potentiometer.
 
 # Test Equipment
