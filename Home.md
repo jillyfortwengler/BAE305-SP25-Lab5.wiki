@@ -295,14 +295,8 @@ In part 2 of the lab we connected the potentiometer to our circuit and adjusted 
 
 When we were blocking the light on the photoresistor in part 3, we found that the minimum and maximum analog values we could detect with our circuit were 1 and 385 with overhead light. We took it a step further and flashed all of our flashlights on it to see how much higher it could read, and with 4 flashlights the photoresistor read up to around 763. 
 After we adjusted our code to turn on the LED when the brightness senses by the photoresistor was low, we recorded the following video demonstrating our circuit and code in action.
-<p align="center">
-<video width="50%" control> 
-<source src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203-%20Blinking%20with%20no%20light.MOV" type="video/MOV">
-</video>
-</p>
-<p align="center">
-  <em>Figure 12: Video of Circuit 3 "night light"</em>
-</p>
+
+[Click here to view the video](https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203-%20Blinking%20with%20no%20light.MOV)
 
 ## Part 4 - LED Dimmer using PWM
 For part 4, we recorded what happens to the signal when we turned the knob of the potentiometer. When the potentiometer was reading 0, the LED was off, and no wave was displayed on the oscilloscope. As we increased the value of the potentiometer, it increased the wavelength on the oscilloscope and the brightness of the LED. The two images shown below are of the oscilloscope when the potentiometer was reading 49 and 950.
@@ -310,13 +304,13 @@ For part 4, we recorded what happens to the signal when we turned the knob of th
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%2049.JPG">
 </p>
 <p align="center">
-  <em>Figure 13: Oscilloscope when the potentiometer measured 49</em>
+  <em>Figure 12: Oscilloscope when the potentiometer measured 49</em>
 </p>
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%20950.JPG">
 </p>
 <p align="center">
-  <em>Figure 14: Oscilloscope when the potentiometer measured 950</em>
+  <em>Figure 13: Oscilloscope when the potentiometer measured 950</em>
 </p>
 
 # Discussion
