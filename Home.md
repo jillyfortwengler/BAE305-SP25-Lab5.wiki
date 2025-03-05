@@ -5,7 +5,7 @@ Jilly Fortwengler, Abbie Davidson, Natalie Willett, Lauren Kargas
 March 5 2025
 
 # Summary
-The goal of this lab is to learn about the function of microcontrollers and how to use them with the Arduino IDE software. The software was introduced by blinking an LED using a downloaded code from Arduino. Then, use the same to control the LED with a potentiometer by changing the resistance values that were displayed by the program. THe LED was then controlled using a photoresistor similar to the methods of the poteniometer. Finally, using the circuit with the potentiometer the LED is dimmed using PWM. 
+The goal of this lab is to learn about the function of microcontrollers and how to use them with the Arduino IDE software. The software was introduced by blinking an LED using a downloaded code from Arduino. Then, use the same to control the LED with a potentiometer by changing the resistance values that were displayed by the program. The LED was then controlled using a photoresistor similar to the methods of the potentiometer. Finally, using the circuit with the potentiometer the LED is dimmed using PWM. 
 
 # Materials
 From the instructor:
@@ -20,21 +20,20 @@ From the SparkFun Inventor’s kit:
 
 # Assembly Procedures
 ## Part 1 - Blinking an LED
-1. We assembled our redboard and breadboard onto the sparkfun base.
-INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already done
-2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures X and X. 
+1. We assembled our RedBoard and breadboard onto the sparkfun base.
+2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures 1 and 2. 
 - LEDs are polarized, so if the light doesn't turn on initially, flip the LED around. 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201.png">
 </p>
 <p align="center">
-  <em>Figure X: Schematic for Circuit 1</em>
+  <em>Figure 1: Schematic for Circuit 1</em>
 </p>
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20picture.jpg">
 </p>
 <p align="center">
-  <em>Figure X: Picture of Circuit 1</em>
+  <em>Figure 2: Picture of Circuit 1</em>
 </p>
 
 3. We connected the RedBoard to our computer. We then opened the blink program from Arduino IDE and downloaded it to the Arduino. The code for this program is shown below.
@@ -87,13 +86,13 @@ void loop() {
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202.png">
 </p>
 <p align="center">
-  <em>Figure X: Schematic for Circuit 2</em>
+  <em>Figure 3: Schematic for Circuit 2</em>
 </p>
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202%20picture.JPG">
 </p>
 <p align="center">
-  <em>Figure X: Picture of Circuit 2</em>
+  <em>Figure 4: Picture of Circuit 2</em>
 </p>
 
 3. We opened the Serial Monitor to verify the Baud Rate on the serial monitor is 9600bps. 
@@ -131,13 +130,13 @@ void loop() {
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203.png">
 </p>
 <p align="center">
-  <em>Figure X: Schematic for Circuit 3</em>
+  <em>Figure 5: Schematic for Circuit 3</em>
 </p>
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203%20picture.JPG">
 </p>
 <p align="center">
-  <em>Figure X: Picture of Circuit 3</em>
+  <em>Figure 6: Picture of Circuit 3</em>
 </p>
 
 2. We used different objects to block the light of the photoresistor to determine the minimum and maximum values we could detect with this circuit.
@@ -188,6 +187,7 @@ void setup() {
   }
 // the loop routine runs over and over again forever:
 ```
+
 4. Part 3 in the test results section shows this code in action.
 
 
@@ -197,13 +197,13 @@ void setup() {
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204.png">
 </p>
 <p align="center">
-  <em>Figure X: Schematic for Circuit 4</em>
+  <em>Figure 7: Schematic for Circuit 4</em>
 </p>
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204%20picture.JPG">
 </p>
 <p align="center">
-  <em>Figure X: Picture of Circuit 4</em>
+  <em>Figure 8: Picture of Circuit 4</em>
 </p>
 2. We added to our existing code so we could read the voltage from the potentiometer and map the voltage value, from 0 to 1023, to a value from 0 to 255.
 - to do this we used the base function map(value, fromLow, fromHigh, toLow, toHigh) and analogWrite(pin, mappedvalue). The way we actually altered our code to meet the goal mentioned above is shown below.
@@ -264,26 +264,58 @@ For part four of this lab, we rebuilt the circuit from part 2 which used the pot
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204%20OS%20connect.jpg">
 </p>
 <p align="center">
-  <em>Figure X: Circuit 4 connected to the oscilloscope</em>
+  <em>Figure 9: Circuit 4 connected to the oscilloscope</em>
 </p>
 
 # Results
 
 ## Part 1 - Blinking an LED
+
 After our testing to determine the maximum delay required to make the LED appear as though it's always on, we determined that the maximum delay should be 10 UNIT??. An image of the LED appearing constantly on is shown below. 
 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20light%20on.jpg">
 </p>
 <p align="center">
-  <em>Figure X: Picture of Circuit 1 constantly lit</em>
+  <em>Figure 10: Picture of Circuit 1 constantly lit</em>
 </p>
 
 ## Part 2 - Controlled an LED with a potentiometer
 
+In part 2 of the lab we connected the potentiometer to our circuit and adjusted our code so the LED blinking time was based on the value read from the potentiometer. We found that the lower the potentiometer was, the faster the blinks were. This is because the low value from the potentiometer decreased the delay time. An image of the light being on with the potentiometer is shown below. 
+
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202%20light%20on.jpg">
+</p>
+<p align="center">
+  <em>Figure 11: Picture of Circuit 2 with the LED lit</em>
+</p>
+
 ## Part 3 - Controlling an LED with a photoresistor
 
+When we were blocking the light on the photoresistor in part 3, we found that the minimum and maximum analog values we could detect with our circuit were 1 and 385 with overhead light. We took it a step further and flashed all of our flashlights on it to see how much higher it could read, and with 4 flashlights the photoresistor read up to around 763. 
+After we adjusted our code to turn on the LED when the brightness senses by the photoresistor was low, we recorded the following video demonstrating our circuit and code in action.
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203-%20Blinking%20with%20no%20light.mov">
+</p>
+<p align="center">
+  <em>Figure 12: Video of Circuit 3 "night light"</em>
+</p>
+
 ## Part 4 - LED Dimmer using PWM
+For part 4, we recorded what happens to the signal when we turned the knob of the potentiometer. When the potentiometer was reading 0, the LED was off, and no wave was displayed on the oscilloscope. As we increased the value of the potentiometer, it increased the wavelength on the oscilloscope and the brightness of the LED. The two images shown below are of the oscilloscope when the potentiometer was reading 49 and 950.
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%2049.jpg">
+</p>
+<p align="center">
+  <em>Figure 13: Oscilloscope when the potentiometer measured 49</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Part%204%20OS%20950.jpg">
+</p>
+<p align="center">
+  <em>Figure 14: Oscilloscope when the potentiometer measured 950</em>
+</p>
 
 # Discussion
 
