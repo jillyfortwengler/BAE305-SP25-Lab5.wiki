@@ -297,7 +297,7 @@ When we were blocking the light on the photoresistor in part 3, we found that th
 After we adjusted our code to turn on the LED when the brightness senses by the photoresistor was low, we recorded the following video demonstrating our circuit and code in action.
 <p align="center">
 <video width="50%" control> 
-<source src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203-%20Blinking%20with%20no%20light.MOV">
+<source src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203-%20Blinking%20with%20no%20light.MOV" type="video/MOV">
 </video>
 </p>
 <p align="center">
