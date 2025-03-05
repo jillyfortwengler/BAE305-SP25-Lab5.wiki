@@ -257,6 +257,9 @@ After controlling an LED by manually adjusting code, we then controlled the LED 
 For the third part of our lab, we replaced our potentiometer with a photoresistor. A photoresistor adjusts its resistance with light levels. To observe how it affected our circuit, we used different objects to block the light on the photoresistor, then noted the analog value output on the Serial Monitor. Using flashlights on our phone, the maximum value we observed was _____. Using our hands and clothing to completely shield the photoresistor, the minimum value we observed was _____. As we increased light, the resistance _____ and the  LED ____. As we decreased light, the resistance ____, and the LED ______. **Adjusted our code so the LED only turned on when the light level was low, like a nightlight or streetlight** 
 
 ## Part 4 - LED Dimmer using PWM
+
+For part four of this lab, we rebuilt the circuit from part 2 which used the potentiometer. We switched the LED to one that is PWM capable. PWM stands for pulse width modulation ____
+
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%204%20OS%20connect.jpg">
 </p>
