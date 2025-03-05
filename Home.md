@@ -22,14 +22,23 @@ From the SparkFun Inventor’s kit:
 1. We assembled our redboard and breadboard onto the sparkfun base.
 INSERT PICTURE OF JUST THE BASE, idk how they were assembled bc ours was already done
 2. We assembled a circuit on our RedBoard including a 330Ω resistor and a red LED in series to pin 13. A schematic and a picture of our board are shown below in Figures X and X. 
+- LEDs are polarized, so if the light doesn't turn on initially, flip the LED around. 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201.png">
 </p>
 <p align="center">
   <em>Figure X: Schematic for Circuit 1</em>
 </p>
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20picture.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit 1</em>
+</p>
 
-3. We opened the blink program from Arduino IDE and downloaded it to the Arduino. The code for this program is shown below.
+3. We connected the RedBoard to our computer. We then opened the blink program from Arduino IDE and downloaded it to the Arduino. The code for this program is shown below.
+- We selected the board Arduino UNO (Tools>Board>Arduino Uno) and the COM port (Tools>Port>COM)
+
 ```cpp
 // the setup function runs once when you press reset or power the board
 void setup() {
@@ -46,7 +55,7 @@ void loop() {
 }
 ```
 
-4. 
+4. We decreased the delay in the blinking of the LED until the light appeared like it was on constantly. A picture of this is shown in the test results section for Part 1.
 
 ## Part 2 - Controlled an LED with a potentiometer
 1. We opened the program Analog Read Serial and downloaded it to the Arduino. The code for this program is shown below.
@@ -72,16 +81,23 @@ void loop() {
 }
 ```
 
-2. Keeping our circuit from Part 1, we also connected our potentiometer to power with the variable resistance pin connected to A0. A schematic and a picture of our circuit are both shown below. 
+2. Keeping our circuit from Part 1, we also connected our potentiometer to power with the variable resistance pin (middle pin) connected to A0. A schematic and a picture of our circuit are both shown below. 
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202.png">
 </p>
 <p align="center">
-  <em>Figure X: Schematic for Circuit 1</em>
+  <em>Figure X: Schematic for Circuit 2</em>
 </p>
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%202%20picture.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit 2</em>
+</p>
+
 3. We opened the Serial Monitor to verify the Baud Rate on the serial monitor is 9600bps. 
 4. We added the code from part one to the new code from this part to set the blinking time to the value read from the potentiometer.
-- we had to set a variable equal to the potentiometer value (sensor value), then set the delay to equal that variable. It needs to read the sensor before turning on and off. The delay for LED should be the sensor value
+- we had to set a variable equal to the potentiometer value (sensor value), then set the delay to equal that variable. It needs to read the sensor before turning on and off. The delay for the LED should be the sensor value because the delay for the LED needs to be controllable. 
 
 ``` cpp
 void setup() {
@@ -109,15 +125,73 @@ void loop() {
 ```
 
 ## Part 3 - Controlling an LED with a photoresistor
+1. We used our program from part 2 and replaced the potentiometer with a photoresistor in series with a 10kΩ resistor. The 5V pin was connected to the photoresistor, ground to the resistor, and we connected the node between the photoresistor and the 10kΩ resistor to A0.
 <p align="center">
 <img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203.png">
 </p>
 <p align="center">
-  <em>Figure X: Schematic for Circuit 1</em>
+  <em>Figure X: Schematic for Circuit 3</em>
+</p>
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%203%20picture.JPG">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit 3</em>
 </p>
 
-## Part 4 - LED Dimmer using PWM
+2. We used different objects to block the light of the photoresistor to determine the minimum and maximum values we could detect with this circuit.
+3. We added an if else statement in our code to turn on the LED only when the brightness senses by the photoresistor was low (like a night light). In our case we set low to be less then 50. Our code after this new addition is shown below.
 
+```cpp
+/*
+  AnalogReadSerial
+
+
+  Reads an analog input on pin 0, prints the result to the Serial Monitor.
+  Graphical representation is available using Serial Plotter (Tools > Serial Plotter menu).
+  Attach the center pin of a potentiometer to pin A0, and the outside pins to +5V and ground.
+
+
+  This example code is in the public domain.
+
+
+  https://www.arduino.cc/en/Tutorial/BuiltInExamples/AnalogReadSerial
+*/
+void setup() {
+  // initialize digital pin LED_BUILTIN as an output.
+  pinMode(LED_BUILTIN, OUTPUT);
+
+
+// the setup routine runs once when you press reset:
+
+
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+  void loop() {
+   // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(sensorValue); // delay in between reads for stability
+
+
+ if (sensorValue < 50) {
+  digitalWrite(LED_BUILTIN, HIGH);  // turn the LED on (HIGH is the voltage level)
+  delay(sensorValue);                      // wait for a second
+  digitalWrite(LED_BUILTIN, LOW);   // turn the LED off by making the voltage LOW
+  delay(sensorValue);        
+ }
+  else {}
+  }
+// the loop routine runs over and over again forever:
+```
+4. Part 3 in the test results section shows this code in action.
+
+
+## Part 4 - LED Dimmer using PWM
+1. We rebuilt the circuit from part 2 with the potentiometer, but changed the LED pin to one that is PWM capable (
 
 # Test Equipment
 * An oscilloscope
@@ -136,6 +210,14 @@ void loop() {
 # Results
 
 ## Part 1 - Blinking an LED
+After our testing to determine the maximum delay required to make the LED appear as though it's always on, we determined that the maximum delay should be 10 UNIT??. An image of the LED appearing constantly on is shown below. 
+
+<p align="center">
+<img width=50% src="https://github.com/jillyfortwengler/BAE305-SP25-Lab5/blob/main/Circuit%201%20light%20on.jpg">
+</p>
+<p align="center">
+  <em>Figure X: Picture of Circuit 1 constantly lit</em>
+</p>
 
 ## Part 2 - Controlled an LED with a potentiometer
 
