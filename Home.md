@@ -340,29 +340,28 @@ For part 4, we recorded what happens to the signal when we turned the knob of th
 ## Part 1 - Blinking an LED
 Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking that is until the light is still blinking but appears to stay constantly illuminated.  
 **a. What is the value of your delay now?** 
-The delay was 10/11.  
+> The delay was 10/11.  
  
 **b. What field may this “persistence of vision” play a greater role in?** 
-Electronic production of devices such as tv screens or overhead lights is the most applicable field for a blinking LED. On display screens, every screen is flickering at any given point in time - the higher the frame rate, the harder it is to notice the flicker. This is why higher frame rate devices are perceived as smoother. 
+> Electronic production of devices such as tv screens or overhead lights is the most applicable field for a blinking LED. On display screens, every screen is flickering at any given point in time - the higher the frame rate, the harder it is to notice the flicker. This is why higher frame rate devices are perceived as smoother. 
 
 ## Part 2 - Controlled an LED with a potentiometer
 **a. What is the difference between an analog and a digital signal?**. 
-An analog signal represents information continuously, but a digital signal represents information via discrete values (most often binary), so it can only take on specific states at any given time.   
+> An analog signal represents information continuously, but a digital signal represents information via discrete values (most often binary), so it can only take on specific states at any given time.   
  
 **b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?** 
-Analog signals can be used to represent continuous phenomena in the real world. Some examples of analog signals include sound waves, light intensity, temperature variations, and pressure readings. On the other hand, digital signals convey information using two distinct states: "on" and "off" or "high" and "low" voltage levels. These states are typically represented as a 1 or 0 in binary systems.  
+> Analog signals can be used to represent continuous phenomena in the real world. Some examples of analog signals include sound waves, light intensity, temperature variations, and pressure readings. On the other hand, digital signals convey information using two distinct states: "on" and "off" or "high" and "low" voltage levels. These states are typically represented as a 1 or 0 in binary systems.  
   
 **c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?** 
-A lower value on the potentiometer is shown by faster blinks, which is a result of the delay being changed. 
+> A lower value on the potentiometer is shown by faster blinks, which is a result of the delay being changed. 
 
 ## Part 3 - Controlling an LED with a photoresistor 
-**Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?**  
-Yes, the LED turns on/off immediately after blocking/unblocking the light, respectively.  The change in the LED blinking on/off is immediate because the change in resistance is immediate – this is due to the fact that we have the variable in our code controlling it. 
+**Does the LED turn on immediately after blocking the light? What about when you remove the object blocking the light, does the LED turn off immediately? Why?** 
+> Yes, the LED turns on/off immediately after blocking/unblocking the light, respectively.  The change in the LED blinking on/off is immediate because the change in resistance is immediate – this is due to the fact that we have the variable in our code controlling it. 
 
 ## Part 4 - LED Dimmer using PWM
-Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.  
-
-Turning the knob on the potentiometer dims and brightens the LED, as shown via the oscilloscope readings below.  
+**Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED brightness when you turn the knob of the potentiometer.**  
+> Turning the knob on the potentiometer dims and brightens the LED, as shown via the oscilloscope readings below.  
 
 Potentiometer at 0:  
 
