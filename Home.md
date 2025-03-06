@@ -5,7 +5,7 @@ Jilly Fortwengler, Abbie Davidson, Natalie Willett, Lauren Kargas
 March 5 2025
 
 # Summary
-The goal of this lab is to learn about the function of microcontrollers and how to use them with the Arduino IDE software. The software was introduced by blinking an LED using a downloaded code from Arduino. Then, use the same to control the LED with a potentiometer by changing the resistance values that were displayed by the program. The LED was then controlled using a photoresistor similar to the methods of the potentiometer. Finally, using the circuit with the potentiometer the LED is dimmed using PWM. This lab was completed as a group of four; one group had difficulty getting Arduino IDE to download to their computers, so we worked together to complete this lab.
+The goal of this lab is to learn about the function of microcontrollers and how to use them with the Arduino IDE software. The software was introduced by blinking an LED using a downloaded code from Arduino. Then, use the same program to read the resistance values of the potentiometer in order to control the brightness of the LED by adjusting the resistance. The LED was then controlled by a  photoresistor similar to the methods of the potentiometer. As the light increased, the resistance increased which caused the LED to blink slower and the opposite occurred when the light decreased.  Finally, using the circuit with the potentiometer the LED is dimmed using PWM. By converting a digital code into an analog signal, the LED is able to be controlled. This lab was completed as a group of four; one group had difficulty getting Arduino IDE to download to their computers, so we worked together to complete this lab.
 
 # Materials
 From the instructor:
