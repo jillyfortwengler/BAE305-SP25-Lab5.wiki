@@ -10,6 +10,7 @@ The goal of this lab is to learn about the function of microcontrollers and how 
 # Materials
 From the instructor:
 * A 330Ω resistor
+
 From the SparkFun Inventor’s kit:
 * RedBoard
 * Photoresistor
