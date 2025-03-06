@@ -339,15 +339,17 @@ For part 4, we recorded what happens to the signal when we turned the knob of th
 
 ## Part 1 - Blinking an LED
 Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions) until the LED just stops blinking that is until the light is still blinking but appears to stay constantly illuminated.
-a. What is the value of your delay now?
-The delay was 10/11. 
-b. What field may this “persistence of vision” play a greater role in?
-Electronic production of devices such as tv screens or overhead lights is the most applicable field for a blinking LED. On display screens, every screen is flickering at any given point in time - the higher the frame rate, the harder it is to notice the flicker. This is why higher frame rate devices are perceived as smoother. 
+
+> a. What is the value of your delay now?
+> The delay was 10/11. 
+> b. What field may this “persistence of vision” play a greater role in?
+> Electronic production of devices such as tv screens or overhead lights is the most applicable field for a blinking LED. On display screens, > every screen is flickering at any given point in time - the higher the frame rate, the harder it is to notice the flicker. This is why 
+> higher frame rate devices are perceived as smoother. 
 
 ## Part 2 - Controlled an LED with a potentiometer
-a. What is the difference between an analog and a digital signal?
-An analog signal represents information continuously, but a digital signal represents information via discrete values (most often binary), so it can only take on specific states at any given time.
-b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
+> a. What is the difference between an analog and a digital signal?
+> An analog signal represents information continuously, but a digital signal represents information via discrete values (most often binary), > > so it can only take on specific states at any given time.
+> b. In your lab report, list a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states which can be conveyed by a digital signal?
 Analog signals can be used to represent continuous phenomena in the real world. Some examples of analog signals include sound waves, light intensity, temperature variations, and pressure readings. On the other hand, digital signals convey information using two distinct states: "on" and "off" or "high" and "low" voltage levels. These states are typically represented as a 1 or 0 in binary systems.
 c. What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the LED blinking time?
 A lower value on the potentiometer is shown by faster blinks, which is a result of the delay being changed. 
