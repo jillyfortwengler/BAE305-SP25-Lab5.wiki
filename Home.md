@@ -279,7 +279,7 @@ Next, we adjusted our code, so the LED only turned on when the light level was l
 
 ## Part 4 - LED Dimmer using PWM
 
-For part four of this lab, we rebuilt the circuit from part 2 which used the potentiometer. We switched the LED to one that is PWM capable. PWM stands for pulse width modulation, which is a “means of generating an analog signal from a digital code” according to our lab manual. This means that the pulses between the digital signals will be quick enough to be perceived as analog. The width of the square signal waves changes. After switching the LED, we read the voltage from the potentiometer using the function "map." Then, we connected the oscilloscope to the LED pin and observed that the signal would ____________ and the LED brightness would _____ when ______.
+For part four of this lab, we rebuilt the circuit from part 2 which used the potentiometer. We switched the LED to one that is PWM capable. PWM stands for pulse width modulation, which is a “means of generating an analog signal from a digital code” according to our lab manual. This means that the pulses between the digital signals will be quick enough to be perceived as analog. The width of the square signal waves changes. After switching the LED, we read the voltage from the potentiometer using the function "map." Then, we connected the oscilloscope to the LED pin and observed that as we increased the resistance, we ____ the signal would ____________ and the LED brightness would _____ when ______.
 
 
 <p align="center">
