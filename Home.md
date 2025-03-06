@@ -345,3 +345,4 @@ For part 4, we recorded what happens to the signal when we turned the knob of th
 ## Part 4 - LED Dimmer using PWM
 
 # Conclusion
+In this lab we learned about microcontrollers. Specifically, we used the microcontrollers to "control" the brightness of the LED in a small circuit with Arduino and Arduino IDE. We learned how to use the blink program through Arduino IDE and when the delay is decreased, the LED appears to stay on because there is less time between the on/off. Building onto this, when the potentiometer was added to the circuit the RedBoard read the resistance and it was displayed using Arduino IDE which could control the LED when inputted into the code. 
